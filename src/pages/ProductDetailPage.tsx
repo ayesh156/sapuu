@@ -123,7 +123,7 @@ export const ProductDetailPage: React.FC = () => {
   );
 
   return (
-    <div className="pb-24 lg:pb-16 bg-[#FFFDFB]">
+    <div className="w-full max-w-full overflow-x-clip pb-24 lg:pb-16 bg-[#FFFDFB]">
       {/* Breadcrumb */}
       <div className="border-b border-[rgba(184,138,59,0.16)] bg-[#FAF3EE]/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center gap-2 text-xs text-[#8C7A72] overflow-x-auto whitespace-nowrap">

@@ -26,14 +26,14 @@ export const FiligreeDivider: React.FC<FiligreeDividerProps> = ({
 
   return (
     <div
-      className={`flex items-center justify-center w-full select-none ${
+      className={`flex items-center justify-center w-full max-w-full overflow-x-clip select-none ${
         compact ? 'my-4' : 'my-8'
       } ${className}`}
       aria-hidden="true"
     >
       <svg
         viewBox="0 0 420 44"
-        className={compact ? 'w-60 h-8' : 'w-80 sm:w-96 h-10'}
+        className={compact ? 'w-60 max-w-full h-8' : 'w-80 sm:w-96 max-w-full h-10'}
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >

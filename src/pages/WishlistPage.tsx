@@ -19,7 +19,7 @@ export const WishlistPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-[70vh] bg-[#FFFDFB] py-12 sm:py-16">
+    <div className="min-h-[70vh] w-full max-w-full overflow-x-clip bg-[#FFFDFB] py-12 sm:py-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <span className="text-[11px] uppercase tracking-[0.24em] text-[#9E7329] font-medium">

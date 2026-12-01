@@ -29,9 +29,9 @@ export function App() {
         <WishlistProvider>
           <CartProvider>
             <ScrollToTop />
-            <div className="min-h-screen flex flex-col bg-[#FFFDFB] text-[#2C221E]">
+            <div className="min-h-screen w-full max-w-full overflow-x-clip flex flex-col bg-[#FFFDFB] text-[#2C221E]">
               <Header />
-              <main className="flex-1">
+              <main className="flex-1 w-full max-w-full overflow-x-clip">
                 <Routes>
                   <Route path="/" element={<HomePage />} />
                   <Route path="/shop" element={<ShopPage />} />

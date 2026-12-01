@@ -10,11 +10,13 @@ export const SapuuLogoLockup: React.FC<SapuuLogoLockupProps> = ({
   className = '',
 }) => {
   return (
-    <div className={`inline-flex items-center gap-2.5 select-none ${className}`}>
+    <div
+      className={`inline-flex items-center gap-2 sm:gap-2.5 select-none min-w-0 ${className}`}
+    >
       {/* Crisp miniature 6-gem floral emblem */}
       <svg
         viewBox="0 0 40 40"
-        className={compact ? 'w-7 h-7' : 'w-9 h-9'}
+        className={compact ? 'w-8 h-8 shrink-0' : 'w-9 h-9 shrink-0'}
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
@@ -57,16 +59,16 @@ export const SapuuLogoLockup: React.FC<SapuuLogoLockupProps> = ({
       </svg>
 
       {/* Brand Wordmark */}
-      <div className="flex flex-col items-start leading-none">
+      <div className="flex flex-col items-start leading-none min-w-0">
         <span
           className={`font-serif font-semibold tracking-tight text-[#B88A3B] ${
-            compact ? 'text-2xl' : 'text-[28px]'
+            compact ? 'text-xl sm:text-2xl' : 'text-[28px]'
           }`}
           style={{ lineHeight: 0.92 }}
         >
           Sapuu
         </span>
-        <span className="mt-1 text-[8.5px] font-sans font-medium uppercase tracking-[0.34em] text-[#9E7329]">
+        <span className="mt-1 text-[9px] font-sans font-medium uppercase tracking-[0.28em] sm:tracking-[0.34em] text-[#9E7329]">
           JEWELLERY
         </span>
       </div>

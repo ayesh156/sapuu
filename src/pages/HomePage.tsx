@@ -111,20 +111,20 @@ export const HomePage: React.FC = () => {
   );
 
   return (
-    <div>
+    <div className="w-full max-w-full overflow-x-clip">
       {/* 1. Editorial Hero */}
-      <section className="relative overflow-hidden bg-hero-glow border-b border-[rgba(184,138,59,0.2)]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
+      <section className="relative w-full max-w-full overflow-x-clip bg-hero-glow border-b border-[rgba(184,138,59,0.2)]">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="lg:col-span-6 space-y-6 text-center lg:text-left"
+              className="lg:col-span-6 space-y-5 sm:space-y-6 text-center lg:text-left min-w-0"
             >
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FBE9E2] border border-[rgba(184,138,59,0.28)] text-[11px] font-medium uppercase tracking-[0.2em] text-[#9E7329]">
-                <Sparkles className="w-3.5 h-3.5 text-[#B88A3B]" />
-                Ceylon Natural Gemstones &bull; 18K &amp; 22K Gold
+              <div className="inline-flex items-center justify-center gap-1.5 mx-auto lg:mx-0 max-w-full px-3.5 py-1.5 rounded-full bg-[#FBE9E2] border border-[rgba(184,138,59,0.28)] text-[10px] sm:text-xs font-medium uppercase tracking-[0.14em] sm:tracking-[0.2em] text-[#9E7329] text-center leading-relaxed">
+                <Sparkles className="w-3.5 h-3.5 text-[#B88A3B] shrink-0" />
+                <span>Ceylon Natural Gemstones &bull; 18K &amp; 22K Gold</span>
               </div>
 
               <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#2C221E] leading-[1.06] tracking-tight">
@@ -197,7 +197,7 @@ export const HomePage: React.FC = () => {
                 {/* Floating Atelier Tag */}
                 <Link
                   to="/shop?collection=SIGNATURE_FLORAL"
-                  className="absolute -bottom-4 left-6 right-6 sm:left-10 sm:right-10 px-5 py-3.5 rounded-2xl bg-[#FFFDFB]/95 backdrop-blur-md border border-[rgba(184,138,59,0.3)] shadow-luxury flex items-center justify-between gap-3 hover:border-[#B88A3B] transition-colors"
+                  className="absolute -bottom-4 left-3 right-3 sm:left-10 sm:right-10 px-4 sm:px-5 py-3 sm:py-3.5 rounded-2xl bg-[#FFFDFB]/95 backdrop-blur-md border border-[rgba(184,138,59,0.3)] shadow-luxury flex items-center justify-between gap-2 sm:gap-3 hover:border-[#B88A3B] transition-colors"
                 >
                   <div>
                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#8C7A72]">

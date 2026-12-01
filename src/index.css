@@ -24,6 +24,14 @@
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     color: #2c221e;
     background-color: #fffdfb;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  body,
+  #root {
+    overflow-x: clip;
+    max-width: 100%;
   }
 
   h1,

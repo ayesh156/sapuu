@@ -231,7 +231,7 @@ export const CheckoutPage: React.FC = () => {
   const kokoInstallmentLkr = Math.round(totalLkr / 3);
 
   return (
-    <div className="bg-[#FFFDFB] py-10 sm:py-14">
+    <div className="w-full max-w-full overflow-x-clip bg-[#FFFDFB] py-10 sm:py-14">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <span className="text-[11px] uppercase tracking-[0.24em] text-[#9E7329] font-medium">

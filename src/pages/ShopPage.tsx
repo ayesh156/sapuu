@@ -331,9 +331,9 @@ export const ShopPage: React.FC = () => {
   );
 
   return (
-    <div className="min-h-screen bg-[#FFFDFB]">
+    <div className="min-h-screen w-full max-w-full overflow-x-clip bg-[#FFFDFB]">
       {/* Page Banner */}
-      <section className="bg-[#FAF3EE] border-b border-[rgba(184,138,59,0.2)] py-10 sm:py-14">
+      <section className="w-full max-w-full overflow-x-clip bg-[#FAF3EE] border-b border-[rgba(184,138,59,0.2)] py-10 sm:py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.24em] text-[#9E7329] font-medium">
             <Sparkles className="w-3.5 h-3.5 text-[#B88A3B]" />
@@ -355,11 +355,11 @@ export const ShopPage: React.FC = () => {
       </section>
 
       {/* Mobile Sticky Filter & Sort Bar */}
-      <div className="sticky top-[72px] z-30 lg:hidden bg-[#FFFDFB]/95 backdrop-blur-md border-b border-[rgba(184,138,59,0.2)] px-4 py-3 flex items-center justify-between gap-3">
+      <div className="sticky top-16 sm:top-[72px] z-30 lg:hidden w-full max-w-full bg-[#FFFDFB]/95 backdrop-blur-md border-b border-[rgba(184,138,59,0.2)] px-3 sm:px-4 py-3 flex items-center justify-between gap-2">
         <button
           type="button"
           onClick={() => setMobileFiltersOpen(true)}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#FAF3EE] border border-[rgba(184,138,59,0.28)] text-xs font-medium text-[#2C221E]"
+          className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl bg-[#FAF3EE] border border-[rgba(184,138,59,0.28)] text-xs font-medium text-[#2C221E] shrink-0"
         >
           <SlidersHorizontal className="w-3.5 h-3.5 text-[#B88A3B]" />
           Filters &amp; Sort
@@ -370,7 +370,7 @@ export const ShopPage: React.FC = () => {
           )}
         </button>
 
-        <div className="w-44 shrink-0">
+        <div className="w-36 sm:w-44 shrink-0">
           <SearchableSelect
             id="shop-sort-mobile"
             options={SORT_OPTIONS}

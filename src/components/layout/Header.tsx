@@ -37,9 +37,9 @@ export const Header: React.FC = () => {
   return (
     <>
       {/* Top Announcement Bar */}
-      <div className="bg-[#2C221E] text-[#FAF3EE] text-[11px] sm:text-xs py-2 px-4 text-center tracking-wide border-b border-[#B88A3B]/30">
-        <p className="inline-flex items-center justify-center gap-2 font-sans">
-          <Sparkles className="w-3 h-3 text-[#D7B265] shrink-0" />
+      <div className="w-full max-w-full overflow-x-clip bg-[#2C221E] text-[#FAF3EE] text-[11px] sm:text-xs py-2 px-3 sm:px-4 text-center leading-snug tracking-wide border-b border-[#B88A3B]/30">
+        <p className="inline-flex items-center justify-center gap-1.5 font-sans max-w-full">
+          <Sparkles className="hidden sm:inline-block w-3 h-3 text-[#D7B265] shrink-0" />
           <span>
             100% Certified Natural Ceylon Gems &bull; Insured Islandwide &amp; Worldwide Delivery
           </span>
@@ -47,24 +47,27 @@ export const Header: React.FC = () => {
       </div>
 
       {/* Sticky Glassmorphic Header */}
-      <header className="sticky top-0 z-40 bg-[#FFFDFB]/88 backdrop-blur-md border-b border-[rgba(184,138,59,0.22)]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-4">
-          {/* Mobile menu button */}
-          <div className="flex items-center lg:hidden">
+      <header className="sticky top-0 z-40 w-full max-w-full bg-[#FFFDFB]/90 backdrop-blur-md border-b border-[rgba(184,138,59,0.22)]">
+        <div className="w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-2">
+          {/* Left: Mobile Menu + Brand Lockup */}
+          <div className="flex items-center gap-1.5 sm:gap-3 min-w-0">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
               aria-label="Open navigation menu"
-              className="p-2 -ml-2 rounded-xl text-[#2C221E] hover:bg-[#FAF3EE]"
+              className="p-2 -ml-1 rounded-xl text-[#2C221E] hover:bg-[#FAF3EE] shrink-0 lg:hidden"
             >
               <Menu className="w-5 h-5" />
             </button>
-          </div>
 
-          {/* Brand Lockup */}
-          <Link to="/" className="shrink-0" aria-label="Sapuu Jewellery Home">
-            <SapuuLogoLockup compact />
-          </Link>
+            <Link
+              to="/"
+              className="shrink min-w-0"
+              aria-label="Sapuu Jewellery Home"
+            >
+              <SapuuLogoLockup compact />
+            </Link>
+          </div>
 
           {/* Desktop Navigation */}
           <nav
@@ -90,13 +93,13 @@ export const Header: React.FC = () => {
           </nav>
 
           {/* Right Utilities */}
-          <div className="flex items-center gap-1.5 sm:gap-2.5">
-            {/* Currency Toggle */}
+          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+            {/* Currency Toggle (hidden on < sm; available inside Mobile Drawer) */}
             <button
               type="button"
               onClick={toggleCurrency}
               aria-label="Toggle display currency between LKR and USD"
-              className="px-2.5 py-1.5 rounded-full text-[11px] font-semibold tracking-wider border border-[rgba(184,138,59,0.3)] bg-[#FAF3EE] text-[#2C221E] hover:border-[#B88A3B] transition-colors"
+              className="hidden sm:inline-flex items-center justify-center px-2.5 py-1.5 rounded-full text-[11px] font-semibold tracking-wider border border-[rgba(184,138,59,0.3)] bg-[#FAF3EE] text-[#2C221E] hover:border-[#B88A3B] transition-colors"
             >
               {currency === 'LKR' ? 'LKR' : 'USD'}
             </button>
@@ -106,16 +109,16 @@ export const Header: React.FC = () => {
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label="Search jewellery"
-              className="w-9 h-9 rounded-full flex items-center justify-center text-[#2C221E] hover:bg-[#FAF3EE] transition-colors"
+              className="p-2 rounded-full flex items-center justify-center text-[#2C221E] hover:bg-[#FAF3EE] transition-colors"
             >
               <Search className="w-[18px] h-[18px]" />
             </button>
 
-            {/* Wishlist */}
+            {/* Wishlist (hidden on < sm; available inside Mobile Drawer) */}
             <Link
               to="/wishlist"
               aria-label="Wishlist"
-              className="relative w-9 h-9 rounded-full flex items-center justify-center text-[#2C221E] hover:bg-[#FAF3EE] transition-colors"
+              className="hidden sm:inline-flex relative w-9 h-9 rounded-full items-center justify-center text-[#2C221E] hover:bg-[#FAF3EE] transition-colors"
             >
               <Heart className="w-[18px] h-[18px]" />
               {wishlistCount > 0 && (
@@ -125,12 +128,12 @@ export const Header: React.FC = () => {
               )}
             </Link>
 
-            {/* Cart Trigger */}
+            {/* Compact Cart Trigger */}
             <button
               type="button"
               onClick={openDrawer}
               aria-label="Open shopping bag"
-              className="relative inline-flex items-center gap-2 pl-2.5 pr-3 py-1.5 rounded-full bg-[#FAF3EE] border border-[rgba(184,138,59,0.28)] text-[#2C221E] hover:border-[#B88A3B] transition-colors"
+              className="relative inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-[#FAF3EE] border border-[rgba(184,138,59,0.28)] text-[#2C221E] hover:border-[#B88A3B] transition-colors shrink-0"
             >
               <ShoppingBag className="w-4 h-4 text-[#B88A3B]" />
               <span className="text-xs font-semibold tabular-nums">
@@ -192,7 +195,7 @@ export const Header: React.FC = () => {
                 </Link>
               </nav>
 
-              <div className="p-5 border-t border-[rgba(184,138,59,0.2)] bg-[#FAF3EE] text-xs text-[#5E4E47] space-y-1.5">
+              <div className="p-5 border-t border-[rgba(184,138,59,0.2)] bg-[#FAF3EE] text-xs text-[#5E4E47] space-y-2">
                 <p className="font-semibold text-[#2C221E]">
                   {siteConfig.showroomHeading}
                 </p>
@@ -208,9 +211,12 @@ export const Header: React.FC = () => {
                   <button
                     type="button"
                     onClick={toggleCurrency}
-                    className="text-[#9E7329] font-semibold hover:underline"
+                    className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#FFFDFB] border border-[rgba(184,138,59,0.3)] text-[#9E7329] font-semibold hover:border-[#B88A3B] transition-colors"
                   >
-                    Display Currency: {currency === 'LKR' ? 'LKR / USD' : 'USD / LKR'} ({currency})
+                    <span>Display Currency:</span>
+                    <span className="text-[#2C221E]">
+                      {currency === 'LKR' ? 'LKR / USD' : 'USD / LKR'} ({currency})
+                    </span>
                   </button>
                 </div>
               </div>

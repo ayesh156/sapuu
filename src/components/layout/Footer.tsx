@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#FAF3EE] border-t border-[rgba(184,138,59,0.24)] text-[#5E4E47]">
+    <footer className="w-full max-w-full overflow-x-clip bg-[#FAF3EE] border-t border-[rgba(184,138,59,0.24)] text-[#5E4E47]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-5">
         <FiligreeDivider compact className="mt-0 mb-5" />
 

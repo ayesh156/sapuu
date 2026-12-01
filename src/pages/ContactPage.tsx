@@ -101,7 +101,7 @@ export const ContactPage: React.FC = () => {
   );
 
   return (
-    <div className="bg-[#FFFDFB] py-10 sm:py-14">
+    <div className="w-full max-w-full overflow-x-clip bg-[#FFFDFB] py-10 sm:py-14">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-10">

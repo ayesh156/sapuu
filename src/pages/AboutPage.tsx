@@ -43,9 +43,9 @@ const TRUST_PILLARS = [
 
 export const AboutPage: React.FC = () => {
   return (
-    <div className="bg-[#FFFDFB]">
+    <div className="w-full max-w-full overflow-x-clip bg-[#FFFDFB]">
       {/* 1. Editorial Hero Section */}
-      <section className="relative overflow-hidden bg-hero-glow border-b border-[rgba(184,138,59,0.2)] py-14 sm:py-20">
+      <section className="relative w-full max-w-full overflow-x-clip bg-hero-glow border-b border-[rgba(184,138,59,0.2)] py-12 sm:py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
